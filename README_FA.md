@@ -12,13 +12,13 @@
 
 <br/>
 
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk"><img src="https://img.shields.io/badge/⬇_دانلود_APK-نسخهٔ_1.0.3_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="دانلود نسخه ۱.۰.۳" /></a>&nbsp;
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk"><img src="https://img.shields.io/badge/⬇_دانلود_APK-نسخهٔ_1.0.4_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="دانلود نسخه ۱.۰.۴" /></a>&nbsp;
 <a href="./README.md"><img src="https://img.shields.io/badge/English_README-Docs-06B6D4?style=for-the-badge" alt="English README" /></a>&nbsp;
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/★_ستاره-حمایت-F97316?style=for-the-badge" alt="حمایت با ستاره" /></a>
 
 <br/><br/>
 
-<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.3 (vc 48)</code> &nbsp;·&nbsp; <code>ورکر خودکار</code> &nbsp;·&nbsp; <code>Muse و Gemini</code> &nbsp;·&nbsp; <code>۱٬۴۰۴ مهارت آفلاین</code> &nbsp;·&nbsp; <code>۶ مدل GGUF آفلاین</code></sub>
+<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.4 (vc 49)</code> &nbsp;·&nbsp; <code>ورکر خودکار</code> &nbsp;·&nbsp; <code>Muse و Gemini</code> &nbsp;·&nbsp; <code>۱٬۴۰۴ مهارت آفلاین</code> &nbsp;·&nbsp; <code>۶ مدل GGUF آفلاین</code></sub>
 
 <br/>
 
@@ -28,7 +28,7 @@
 
 <br/>
 
-<img src="./docs/assets/pol-bento.svg" width="100%" alt="چهار ستون کل اپلیکیشن Pol 1.0.3: پل/میوز/جمنای، آنتی‌گرویتی و استودیو، ۱٬۴۰۴ مهارت و استیج، هوش مصنوعی آفلاین GGUF" />
+<img src="./docs/assets/pol-bento.svg" width="100%" alt="چهار ستون کل اپلیکیشن Pol 1.0.4: پل/میوز/جمنای، آنتی‌گرویتی و استودیو، ۱٬۴۰۴ مهارت و استیج، هوش مصنوعی آفلاین GGUF" />
 
 <br/>
 
@@ -105,13 +105,13 @@
 
 <br/>
 
-<img src="./docs/assets/pol-architecture.svg" width="100%" alt="نمودار معماری شاخه‌ای کامل اپلیکیشن Pol 1.0.3" />
+<img src="./docs/assets/pol-architecture.svg" width="100%" alt="نمودار معماری شاخه‌ای کامل اپلیکیشن Pol 1.0.4" />
 
 <details>
 <summary><b>🔀 درخت شاخه‌ها و توضیحات صادقانهٔ شبکه و آفلاین</b></summary>
 
 ```text
-Pol 1.0.3 · داشبورد یکپارچه اندروید
+Pol 1.0.4 · داشبورد یکپارچه اندروید
 ├── ☁️ تنظیمات پل کلودفلر
 │   ├── ساخت خودکار Worker روی اکانت کلودفلر خودت با یک کلیک
 │   ├── آزمایش زندهٔ پل و خروجی + تنظیمات دستی Worker و BRIDGE_TOKEN
@@ -166,7 +166,7 @@ Pol 1.0.3 · داشبورد یکپارچه اندروید
 
 ## 🚀 شروع سریع
 
-۱. **نصب** — [`Pol-Cloudflare-Bridge-1.0.3.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) را نصب کن (`versionCode 48` با کلید امضای یکسان — مستقیم روی `1.0.2` آپدیت می‌شود).
+۱. **نصب** — [`Pol-Cloudflare-Bridge-1.0.4.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) را نصب کن (`versionCode 49` با کلید امضای یکسان — مستقیم روی `1.0.3` و نسخه‌های قبلی آپدیت می‌شود).
 ۲. **ساخت ورکر شخصی *(اختیاری)*** — با وارد کردن API Token کلودفلر، ورکر اختصاصی خودت را با یک کلیک بساز (یا پوشهٔ [`worker/`](./worker/) را دستی مستقر کن).
 ۳. **انتخاب مسیر** — مستقیم وارد **Muse** یا **Gemini** شو، استودیوی **Antigravity** را باز کن، یا یکی از **۶ مدل GGUF** را برای چت کاملاً آفلاین دانلود کن.
 
@@ -178,16 +178,16 @@ Pol 1.0.3 · داشبورد یکپارچه اندروید
 
 | نسخه | پکیج | حجم | پیش‌نیاز | دریافت |
 | :---: | :---: | :---: | :--- | :---: |
-| **`1.0.3`** (`vc 48`) | `app.pol.bridge` | **۱۹۶.۳ مگابایت** (`205,824,807` B) | اندروید ۸ تا ۱۵ (API 26–35) · ARM64 | [**⬇️ دانلود APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) |
+| **`1.0.4`** (`vc 49`) | `app.pol.bridge` | **۱۹۶.۳ مگابایت** (`205,816,615` B) | اندروید ۸ تا ۱۵ (API 26–35) · ARM64 | [**⬇️ دانلود APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) |
 
 <details>
 <summary><b>🔒 تأیید اصالت (Checksums)، امنیت و وضعیت سورس</b></summary>
 
-- **SHA-256:** `b46506ea3617c2eed99d5792dfb19c3c30f56220787856846e8283ae742060ec`
-- **MD5:** `2d9b9bf5fd0a1f79fd6bb8136529d57b`
-- **گواهی امضای APK (v2 + v3) SHA-256:** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
+- **SHA-256:** `790636f392eb8e12b006bddef9a06877fd624b3308c62bd8bf0a3afe7732dae0`
+- **MD5:** `b52354c7b23d0dc7b794846d17673cf4`
+- **گواهی امضای APK (v1 + v2 + v3) SHA-256:** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
 - **یادداشت امنیتی:** پُل یک پروژهٔ مستقل است و محصول رسمی Meta، Google یا Cloudflare نیست. اعتبارنامهٔ پل پیش‌فرض در APK عمومی را قابل استخراج در نظر بگیر؛ برای استفادهٔ خصوصی، ورکر شخصی خودت را (به‌صورت خودکار داخل برنامه یا از [`worker/`](./worker/)) بساز و اطلاعات حساس را از پل‌های غیرشخصی عبور نده.
-- **وضعیت سورس:** اسکریپت‌های منتخب نسخهٔ `1.0.3`، پل Live Stage، Paper-Morph و `skills-manifest.json` در [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) همراه با [`worker/`](./worker/) منتشر شده‌اند؛ سورس کامل قابل بازتولید مستقل APK فعلاً در مخزن موجود نیست.
+- **وضعیت سورس:** سورس‌های جاوای اصلاح‌شدهٔ پروتکل نسخهٔ `1.0.4` (`PolProtocol`، `ResponsesProtocol`، `AnthropicProtocol`، `PolStreamAdapter`) در [`android/patches/v1.0.4/`](./android/patches/v1.0.4/) در کنار اسکریپت‌های `1.0.3` و `skills-manifest.json` در [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) و [`worker/`](./worker/) منتشر شده‌اند؛ سورس کامل قابل بازتولید مستقل APK فعلاً در مخزن موجود نیست.
 
 </details>
 
@@ -197,7 +197,7 @@ Pol 1.0.3 · داشبورد یکپارچه اندروید
 
 **Pol Cloudflare Bridge** · یک اپلیکیشن برای کلودفلر، میوز، جمنای، استودیوی آنتی‌گرویتی و هوش مصنوعی آفلاین.
 
-[انتشارها](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [تاریخچه تغییرات](./CHANGELOG.md) &nbsp;·&nbsp; [پچ‌های `v1.0.3`](./android/patches/v1.0.3/) &nbsp;·&nbsp; [امنیت](./SECURITY.md) &nbsp;·&nbsp; [English](./README.md)
+[انتشارها](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [تاریخچه تغییرات](./CHANGELOG.md) &nbsp;·&nbsp; [پچ‌های `v1.0.4`](./android/patches/v1.0.4/) &nbsp;·&nbsp; [امنیت](./SECURITY.md) &nbsp;·&nbsp; [English](./README.md)
 
 <sub>ساخته‌شده توسط <a href="https://github.com/imgutss">Guts · imgutss</a></sub>
 

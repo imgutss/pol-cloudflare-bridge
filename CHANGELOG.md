@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.4] - 2026-11-30
+
+### 🛡️ Fixed
+- **Root-Cause Fix for Custom API `HTTP 502 upstream_error` on Tool & Subagent Calls:** Rewrote message/part translation across all three Custom API protocol translators (`PolProtocol`, `ResponsesProtocol`, and `AnthropicProtocol`) to dispatch on part type (`functionResponse` / `function_response`) independently of `role`. Previously, Antigravity's `role: "model"` tool results were skipped in the assistant branch and replaced with an empty `assistant("")` turn, leaving unanswered `tool_calls` that permanently triggered `HTTP 502` on subsequent turns.
+- **Automatic Recovery for Previously Broken Chats (Auto-Heal):** Tracks active pending tool calls (`openCalls`) and automatically closes unanswered `tool_calls` before non-tool turns or at end-of-history, allowing existing interrupted or previously 502-poisoned conversations to resume cleanly.
+- **Call ID Hygiene, FIFO Matching & Legacy Chat Deduplication:** Normalizes tool `call_id`s to `[A-Za-z0-9_-]{1,64}`, matches ID-less Antigravity `functionResponse`s via exact `id` → FIFO tool name → FIFO fallback, and automatically deduplicates repeated historical `call_pol_1` IDs from earlier builds so strict Anthropic (`/v1/messages`) and OpenAI Responses (`/v1/responses`) endpoints never fail with duplicate-ID `HTTP 400` errors.
+- **Parallel Tool Calls, Tool Visuals & Compactor Safety:** Defers inline tool visual outputs (`image_url` / `input_image` / Anthropic image blocks) until all parallel `openCalls` in the turn finish so user image blocks never split a `role: "tool"` sequence, and safely downgrades orphan `functionResponse` entries (e.g., after `OfflineCompactor` history slicing) to `role: "user"` text.
+- **Streaming & Android `org.json` Hardening:**
+  - Added globally unique atomic synthetic call IDs (`GLOBAL_SYNTH_SEQ`) across turns in `PolStreamAdapter`, `ResponsesProtocol.Stream`, and `AnthropicProtocol.Stream`.
+  - Added `response.output_item.done` `function_call` handling in `ResponsesProtocol.Stream`.
+  - Guarded `PolStreamAdapter` against upstream OpenAI-compatible proxies that repeat the full tool name alongside the same call `id`, and guarded `JSONObject.NULL` reads across all four classes so Android `org.json` never emits literal `"null"` strings.
+- **Full Internal Version Alignment:** Synced `AndroidManifest.xml` (`versionCode 49`, `versionName 1.0.4`), `PolOnline`, `LocalModelProxy`, `LiveStageServer`, `PolAgentRpcServer`, `PolAgentMcpBootstrap`, `McpStudioManager`, `assets/ui/index.html`, `pol_studio_ui.js`, `pol_download.js`, `catalog.json`, and all 4 native MCP `.mjs` servers to `1.0.4`.
+
+### ℹ️ Notes
+- Signed with the same `pol_release` certificate (`v1 + v2 + v3`, SHA-256 `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`, `versionCode 49`) for seamless in-place upgrades over `1.0.3` and earlier releases without losing chats, settings, or API profiles.
+- Full patched Java sources for all four protocol classes and verification details are published in [`android/patches/v1.0.4/`](./android/patches/v1.0.4/).
+
+---
+
 ## [1.0.3] - 2026-11-29
 
 ### 🚀 Added

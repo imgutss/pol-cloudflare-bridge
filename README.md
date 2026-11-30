@@ -10,13 +10,13 @@
 
 <br/>
 
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-v1.0.3_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download Pol 1.0.3 APK" /></a>&nbsp;
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-v1.0.4_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download Pol 1.0.4 APK" /></a>&nbsp;
 <a href="./README_FA.md"><img src="https://img.shields.io/badge/راهنمای_فارسی-Persian-06B6D4?style=for-the-badge" alt="Persian README" /></a>&nbsp;
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/★_Star-Support-F97316?style=for-the-badge" alt="Star Repository" /></a>
 
 <br/><br/>
 
-<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.3 (vc 48)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
+<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.4 (vc 49)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 <br/>
 
-<img src="./docs/assets/pol-bento.svg" width="100%" alt="Four Core Pillars of Pol 1.0.3: Bridge/Muse/Gemini, Antigravity & Studio, 1,404 Skills & Stage, Offline GGUF AI" />
+<img src="./docs/assets/pol-bento.svg" width="100%" alt="Four Core Pillars of Pol 1.0.4: Bridge/Muse/Gemini, Antigravity & Studio, 1,404 Skills & Stage, Offline GGUF AI" />
 
 <br/>
 
@@ -103,13 +103,13 @@ Every path begins at the same launcher — cleanly isolating bridged web service
 
 <br/>
 
-<img src="./docs/assets/pol-architecture.svg" width="100%" alt="Pol 1.0.3 Complete App Branching Architecture Diagram" />
+<img src="./docs/assets/pol-architecture.svg" width="100%" alt="Pol 1.0.4 Complete App Branching Architecture Diagram" />
 
 <details>
 <summary><b>🔀 Compact branch tree &amp; honest platform boundaries</b></summary>
 
 ```text
-Pol 1.0.3 · Unified Android Dashboard
+Pol 1.0.4 · Unified Android Dashboard
 ├── ☁️ Cloudflare Bridge Setup
 │   ├── 1-Click Auto-Provision Worker (CF API Token → new Worker on your account)
 │   ├── Live Bridge & Egress Tester + Manual Worker URL & BRIDGE_TOKEN
@@ -164,7 +164,7 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 ## 🚀 Quick Start
 
-1. **Install** — Download [`Pol-Cloudflare-Bridge-1.0.3.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) (`versionCode 48`, same signing key — upgrades cleanly over `1.0.2`).
+1. **Install** — Download [`Pol-Cloudflare-Bridge-1.0.4.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) (`versionCode 49`, same signing key — upgrades cleanly over `1.0.3` and earlier releases).
 2. **Connect Your Worker *(optional)*** — Enter a Cloudflare API token to auto-create your private Worker in one click (or deploy [`worker/`](./worker/) manually and paste its URL + key).
 3. **Pick Any Path** — Open **Muse** or **Gemini**, jump into **Antigravity + Pol Studio**, or download one of the **6 GGUF models** to chat completely offline.
 
@@ -176,16 +176,16 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 | Release | Package | Size | Requirements | Link |
 | :---: | :---: | :---: | :--- | :---: |
-| **`1.0.3`** (`vc 48`) | `app.pol.bridge` | **196.3 MB** (`205,824,807` B) | Android 8–15 (API 26–35) · ARM64 | [**⬇️ Download APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) |
+| **`1.0.4`** (`vc 49`) | `app.pol.bridge` | **196.3 MB** (`205,816,615` B) | Android 8–15 (API 26–35) · ARM64 | [**⬇️ Download APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) |
 
 <details>
 <summary><b>🔒 Checksums, Security &amp; Source Transparency</b></summary>
 
-- **SHA-256:** `b46506ea3617c2eed99d5792dfb19c3c30f56220787856846e8283ae742060ec`
-- **MD5:** `2d9b9bf5fd0a1f79fd6bb8136529d57b`
-- **APK Signing Cert SHA-256 (v2 + v3):** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
+- **SHA-256:** `790636f392eb8e12b006bddef9a06877fd624b3308c62bd8bf0a3afe7732dae0`
+- **MD5:** `b52354c7b23d0dc7b794846d17673cf4`
+- **APK Signing Cert SHA-256 (v1 + v2 + v3):** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
 - **Security notice:** Pol is an independent project, not an official Meta, Google, or Cloudflare product. Treat any default bridge credential in the public APK as extractable; use your own Cloudflare Worker (auto-provisioned or from [`worker/`](./worker/)) for private traffic and avoid sending sensitive credentials over untrusted bridges.
-- **Source status:** Selected `1.0.3` UI, Live Stage bridge, Paper-Morph scripts, and `skills-manifest.json` live in [`android/patches/v1.0.3/`](./android/patches/v1.0.3/), alongside [`worker/`](./worker/) and earlier sources. A complete reproducible native APK build tree is not currently published.
+- **Source status:** Patched `1.0.4` protocol sources (`PolProtocol`, `ResponsesProtocol`, `AnthropicProtocol`, `PolStreamAdapter`) live in [`android/patches/v1.0.4/`](./android/patches/v1.0.4/), alongside `1.0.3` UI/bridge assets &amp; `skills-manifest.json` in [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) and [`worker/`](./worker/). A complete reproducible native APK build tree is not currently published.
 
 </details>
 
@@ -195,7 +195,7 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 **Pol Cloudflare Bridge** · One app for Cloudflare, Muse, Gemini, Antigravity Studio &amp; Offline AI.
 
-[Releases](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [Changelog](./CHANGELOG.md) &nbsp;·&nbsp; [Patches (`v1.0.3`)](./android/patches/v1.0.3/) &nbsp;·&nbsp; [Security](./SECURITY.md) &nbsp;·&nbsp; [فارسی](./README_FA.md)
+[Releases](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [Changelog](./CHANGELOG.md) &nbsp;·&nbsp; [Patches (`v1.0.4`)](./android/patches/v1.0.4/) &nbsp;·&nbsp; [Security](./SECURITY.md) &nbsp;·&nbsp; [فارسی](./README_FA.md)
 
 <sub>Built by <a href="https://github.com/imgutss">Guts · imgutss</a></sub>
 
