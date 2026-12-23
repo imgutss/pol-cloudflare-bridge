@@ -15,6 +15,12 @@
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk"><img src="https://img.shields.io/badge/⬇_دانلود_APK-نسخهٔ_1.0.4_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="دانلود نسخه ۱.۰.۴" /></a>&nbsp;
 <a href="./README.md"><img src="https://img.shields.io/badge/English_README-Docs-06B6D4?style=for-the-badge" alt="English README" /></a>&nbsp;
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/★_ستاره-حمایت-F97316?style=for-the-badge" alt="حمایت با ستاره" /></a>
+<br/><br/>
+
+### 🎬 [آموزش لاگین میوز](https://black-swordsman-chambers-guts.vercel.app/videos#pol-videos)
+
+> ویدیوهای آموزش پل کلودفلر؛ از لاگین Muse تا آنتی‌گرویتی، جمنای و هوش مصنوعی آفلاین.
+
 
 <br/><br/>
 
