@@ -8,8 +8,8 @@
   <rect x="1" y="1" width="1198" height="666" rx="24" fill="#060811" stroke="#1E293B" stroke-width="1.3"/>
   <rect x="2" y="2" width="1196" height="664" rx="24" fill="url(#dotGrid)"/>
 
-  <text x="36" y="34" fill="#64748B" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">FULL APP BRANCHING ARCHITECTURE · v1.0.4</text>
-  <text x="1164" y="34" text-anchor="end" fill="#64748B" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">ANDROID 8–15 · ARM64</text>
+  <text x="36" y="34" fill="#64748B" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">FULL APP BRANCHING ARCHITECTURE · v1.0.5</text>
+  <text x="1164" y="34" text-anchor="end" fill="#64748B" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">ANDROID 8–15 · ARM64 / V7A / UNIVERSAL</text>
 
   <!-- ROOT NODE -->
   <g transform="translate(342, 46)">
@@ -18,8 +18,8 @@
     <path d="M328 1.2 H488" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round"/>
     <circle cx="34" cy="34" r="6" fill="#22D3EE"/>
     <circle cx="34" cy="34" r="12" fill="none" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.6"/>
-    <text x="58" y="31" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.3">POL 1.0.4 · UNIFIED ANDROID DASHBOARD</text>
-    <text x="58" y="50" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11.5">Cloudflare Auto-Worker · Muse · Gemini · Antigravity Studio · Offline AI</text>
+    <text x="58" y="31" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.3">POL 1.0.5 · UNIFIED ANDROID DASHBOARD</text>
+    <text x="58" y="50" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11.5">Full Browser · Cloudflare Auto-Worker · Muse · Gemini · Antigravity · Offline AI</text>
   </g>
 
   <!-- PRIMARY BRANCH CURVES -->
@@ -39,11 +39,11 @@
   <circle cx="715" cy="114" r="3.5" fill="#34D399"/>
   <circle cx="1049" cy="170" r="4.2" fill="#34D399"/>
 
-  <!-- BRANCH 1: ANTIGRAVITY STUDIO -->
+  <!-- BRANCH 1: ANTIGRAVITY ITSELF -->
   <rect x="36" y="170" width="358" height="314" rx="18" fill="#100D22" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1.3"/>
   <rect x="36" y="170" width="358" height="44" rx="18" fill="#1E133A"/>
   <path d="M56 171 H176" stroke="#C084FC" stroke-width="2.4" stroke-linecap="round"/>
-  <text x="54" y="197" fill="#F3E8FF" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="13.5" font-weight="700">ANTIGRAVITY + STUDIO</text>
+  <text x="54" y="197" fill="#F3E8FF" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="13.5" font-weight="700">ANTIGRAVITY ITSELF</text>
   <rect x="312" y="182" width="66" height="20" rx="10" fill="#2E1A59" stroke="#C084FC" stroke-opacity="0.45"/>
   <text x="345" y="195.5" text-anchor="middle" fill="#E9D5FF" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="9.5" font-weight="700">AGENT</text>
 
@@ -58,19 +58,19 @@
   <path d="M58 295 H76" stroke="#C084FC" stroke-width="1.8"/>
   <circle cx="58" cy="295" r="3.5" fill="#C084FC"/>
   <rect x="78" y="276" width="300" height="39" rx="10" fill="#161430" stroke="#C084FC" stroke-opacity="0.35"/>
-  <text x="92" y="293" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">Live Stage · Vibe · Web-to-APK Signer</text>
-  <text x="92" y="308" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">11 libs · WebView QA · PDF/PPTX/IG · APK</text>
+  <text x="92" y="293" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">Graphics · Live Preview · Web-to-APK</text>
+  <text x="92" y="308" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Three.js · WebGL2/WebGPU · photo-to-world</text>
 
   <path d="M58 346 H76" stroke="#A855F7" stroke-width="1.8"/>
   <circle cx="58" cy="346" r="3.5" fill="#A855F7"/>
   <rect x="78" y="327" width="300" height="39" rx="10" fill="#161430" stroke="#A855F7" stroke-opacity="0.35"/>
-  <text x="92" y="344" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">1,404 Offline Skills Vault</text>
-  <text x="92" y="359" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">48 packs · 49 repos · 8,680 refs · lazy load</text>
+  <text x="92" y="344" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">1,404 Built-in + Online Skills</text>
+  <text x="92" y="359" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Search · fetch · persist · create — no ceiling</text>
 
   <path d="M58 397 H76" stroke="#FB923C" stroke-width="1.8"/>
   <circle cx="58" cy="397" r="3.5" fill="#FB923C"/>
   <rect x="78" y="378" width="300" height="39" rx="10" fill="#161430" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="92" y="395" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">26 Native MCP Tools + Polyfork 3D</text>
+  <text x="92" y="395" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">Custom MCP + 26 Tools · Polyfork 3D</text>
   <text x="92" y="410" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Search · YT · HF · MCP Doctor · custom MCP</text>
 
   <path d="M58 448 H76" stroke="#34D399" stroke-width="1.8"/>
@@ -149,7 +149,7 @@
   <circle cx="1049" cy="316" r="3.5" fill="#34D399"/>
 
   <rect x="952" y="318" width="194" height="58" rx="12" fill="#0E2B24" stroke="#34D399" stroke-opacity="0.34"/>
-  <text x="1049" y="341" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">llama.cpp ARM64 CPU</text>
+  <text x="1049" y="341" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">llama.cpp ARM64/V7A CPU</text>
   <text x="1049" y="359" text-anchor="middle" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Resume · SHA-256 · RAM guard</text>
 
   <path d="M1049 376 V395" stroke="#34D399" stroke-width="2" stroke-dasharray="3 3"/>
@@ -178,7 +178,7 @@
   <rect x="394" y="575" width="492" height="42" rx="11" fill="#23140A" stroke="#FB923C" stroke-opacity="0.52"/>
   <circle cx="414" cy="596" r="4.5" fill="#FB923C"/>
   <text x="428" y="593" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700">Local CONNECT  →  WSS Tunnel  →  Cloudflare Worker</text>
-  <text x="428" y="608" fill="#FDBA74" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Muse · Gemini · Antigravity · Global HTTPS · Anti-403/404</text>
+  <text x="428" y="608" fill="#FDBA74" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="10.5">Browser · Muse · Gemini · Antigravity · Global HTTPS</text>
 
   <path d="M1049 484 V538" stroke="#34D399" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="4 4"/>
   <circle cx="1049" cy="538" r="4" fill="#34D399"/>
