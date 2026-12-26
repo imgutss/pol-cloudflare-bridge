@@ -6,7 +6,7 @@
 
 # 🌌 Pol Cloudflare Bridge
 
-**Cloudflare Auto-Worker · Meta Muse · Google Gemini · Antigravity Studio · Offline GGUF AI — unified in one Android app.**
+**Cloudflare Auto-Worker · Full Browser · Meta Muse · Google Gemini · Antigravity · Offline GGUF AI — unified in one Android app.**
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 <br/><br/>
 
-<sub><code>Android 8–15</code> &nbsp;·&nbsp; <code>arm64-v8a · armeabi-v7a · universal</code> &nbsp;·&nbsp; <code>v1.0.5 (vc 67)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
+<sub><code>Android 8–15</code> &nbsp;·&nbsp; <code>arm64-v8a · armeabi-v7a · universal</code> &nbsp;·&nbsp; <code>v1.0.5 (vc 67)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Built-in + Unbounded Online Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
 
 <br/>
 
@@ -32,7 +32,7 @@
 
 <br/>
 
-<img src="./docs/assets/pol-bento.svg" width="100%" alt="Four Core Pillars of Pol 1.0.4: Bridge/Muse/Gemini, Antigravity & Studio, 1,404 Skills & Stage, Offline GGUF AI" />
+<img src="./docs/assets/pol-bento.svg" width="100%" alt="Four Core Pillars of Pol 1.0.5: Bridge/Muse/Gemini, Antigravity itself, built-in plus unbounded online skills, Offline GGUF AI" />
 
 <br/>
 
@@ -129,7 +129,7 @@ Access **`gemini.google.com`** through your configured bridge without a system V
 <td width="50%" valign="top">
 
 ### 🧠 Offline AI · 6 Ready GGUF Models
-Download once, chat **100% offline on ARM64 CPU (`llama.cpp`)** with pause/resume, automatic **SHA-256 verification**, live **RAM &amp; storage monitor**, in-memory model retention, and streaming Markdown — featuring **Dorna 2 8B (Persian)**, **Qwen 3 14B**, **Qwen 3.5 (9B / 4B)**, **Gemma 3 12B**, and **Aya Expanse 8B**.
+Download once, chat **100% offline on arm64/v7a CPU (`llama.cpp`)** with pause/resume, automatic **SHA-256 verification**, live **RAM &amp; storage monitor**, in-memory model retention, and streaming Markdown — featuring **Dorna 2 8B (Persian)**, **Qwen 3 14B**, **Qwen 3.5 (9B / 4B)**, **Gemma 3 12B**, and **Aya Expanse 8B**.
 
 </td>
 </tr>
@@ -156,8 +156,8 @@ Run interactive **HTML, 3D WebGL, games, books, charts &amp; audio** inline or f
 </td>
 <td width="50%" valign="top">
 
-### 🧩 26 MCP Tools · 1,404 Skills · Team &amp; Watchers
-Built-in **MCP Hub (`POL-AGENT-V12`)** with web search, 30-day research, YouTube, Hugging Face, **Polyfork 3D**, custom MCPs &amp; **MCP Doctor** · **1,404 offline skills** (48 packs, 8,680 refs, lazy-loaded) · **Multi-Model Team Mode** (`TeamOrchestrator`) · scheduled **Auto Watchers (`دیدبان‌ها`)** · and **`PolGoogleRetry`** anti-dropout backoff.
+### 🧩 26 MCP Tools · Skills Without a Ceiling · Team &amp; Watchers
+Built-in **MCP Hub (`POL-AGENT-V12`)** with web search, 30-day research, YouTube, Hugging Face, **Polyfork 3D**, custom MCPs &amp; **MCP Doctor** · **1,404 built-in skills** (48 packs, 8,680 refs, lazy-loaded) **plus unbounded online skills** — Antigravity searches, fetches, persists and auto-selects the right skill for each request, and creates one when none exists · **Multi-Model Team Mode** (`TeamOrchestrator`) · scheduled **Auto Watchers (`دیدبان‌ها`)** · and **`PolGoogleRetry`** anti-dropout backoff.
 
 </td>
 </tr>
@@ -169,17 +169,17 @@ Built-in **MCP Hub (`POL-AGENT-V12`)** with web search, 30-day research, YouTube
 
 ## 🌳 Full-App Branching Architecture
 
-Every path begins at the same launcher — cleanly isolating bridged web services, the Antigravity Studio engine, custom APIs, and air-gapped local inference:
+Every path begins at the same launcher — cleanly isolating the full browser, bridged web services, Antigravity itself, custom APIs, and air-gapped local inference:
 
 <br/>
 
-<img src="./docs/assets/pol-architecture.svg" width="100%" alt="Pol 1.0.4 Complete App Branching Architecture Diagram" />
+<img src="./docs/assets/pol-architecture.svg" width="100%" alt="Pol 1.0.5 Complete App Branching Architecture Diagram" />
 
 <details>
 <summary><b>🔀 Compact branch tree &amp; honest platform boundaries</b></summary>
 
 ```text
-Pol 1.0.4 · Unified Android Dashboard
+Pol 1.0.5 · Unified Android Dashboard
 ├── ☁️ Cloudflare Bridge Setup
 │   ├── 1-Click Auto-Provision Worker (CF API Token → new Worker on your account)
 │   ├── Live Bridge & Egress Tester + Manual Worker URL & BRIDGE_TOKEN
@@ -187,18 +187,24 @@ Pol 1.0.4 · Unified Android Dashboard
 ├── 🌐 Bridged Web Services
 │   ├── 🎨 Meta Muse (muse.ai)      → Smart Login Assist (zero password saved)
 │   └── ✨ Google Gemini             → Persistent Google session + GeminiInsets keyboard fix
-├── 🪐 Antigravity + Pol Studio
+├── 🌐 Full Browser (Pol's own design)
+│   ├── 🔎 8 Search Engines Inside Pol → Same-tab navigation · tabs · desktop mode
+│   ├── 🛠️ 28 Tools on Every Page     → Translator · رادیو وب · نجاتم بده · این طراحی رو بردار
+│   ├── 🧩 Extension Store + ZIP      → 19 extensions · افزونه از گوشی بیار · sandbox first run
+│   └── 🪟 Split-Screen               → Two native sites side by side · drag between panes
+├── 🪐 Antigravity (stronger inside itself)
 │   ├── 🌐 Live Web Browser Agent   → In-chat live view, click, snapshot, anti-403/404
 │   ├── 🔌 8-Provider Encrypted API → OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Relay, Ollama
-│   ├── 🎭 Live Stage & APK Builder → 11 offline libs, Vibe Studio, PDF/PPTX/IG, Web-to-APK, QA
-│   ├── 🧩 26 MCP + Polyfork 3D     → Search, 30-day research, YT, HF, MCP Doctor, custom MCPs
-│   ├── 🧠 1,404 Offline Skills     → 48 packs · 49 GitHub repos · 8,680 refs (lazy-loaded)
+│   ├── 🎮 Graphics & Live Preview  → Three.js · WebGL2 · WebGPU · Web Audio · photo-to-world
+│   ├── 🧩 Custom MCP + 26 Tools    → Build tools in Persian · Polyfork 3D · MCP Doctor
+│   ├── 🧠 Skills Without a Ceiling → 1,404 built-in + online search/fetch/persist/create
+│   ├── 👁️ Eye Loop · Chunked Projects → Self-correction · ~1 GB pieces · resume anytime
 │   └── 🤝 Team · Watchers · Retry  → Multi-model orchestration, scheduled alerts, PolGoogleRetry
 └── 🧠 Offline AI (Air-Gapped · Zero Net)
-    └── 6 GGUF Models (Dorna 2 FA · Qwen 3/3.5 · Gemma 3 · Aya 8B) → llama.cpp ARM64 CPU
+    └── 6 GGUF Models (Dorna 2 FA · Qwen 3/3.5 · Gemma 3 · Aya 8B) → llama.cpp arm64/v7a CPU
 ```
 
-<sub>Pol is not a system-wide VPN; external apps and some native flows may use separate routes, and a fixed outbound country or US IP is not guaranteed. Offline AI is text-only on ARM64 CPU (no offline camera/image input or GPU acceleration).</sub>
+<sub>Pol is not a system-wide VPN; external apps and some native flows may use separate routes, and a fixed outbound country or US IP is not guaranteed. Offline AI is text-only on arm64/v7a CPU (no offline camera/image input or GPU acceleration).</sub>
 
 </details>
 
@@ -208,10 +214,12 @@ Pol 1.0.4 · Unified Android Dashboard
 
 ## 📊 Built-in Scale, Skills &amp; Offline Models
 
-<img src="./docs/assets/pol-vault-bar.svg" width="100%" alt="1,404 Offline Skills, 8,680 Reference Files, 26 MCP + Polyfork 3D, 11 Offline Libs, 8 API Providers, 6 Offline GGUF Models" />
+<img src="./docs/assets/pol-vault-bar.svg" width="100%" alt="1,404 Built-in Skills plus unbounded online skills, 8,680 Reference Files, 26 MCP + Polyfork 3D, 11 Offline Libs, 8 API Providers, 6 Offline GGUF Models" />
+
+The **1,404 built-in skills** below are the starting vault, not the ceiling: for every request Antigravity can **search online for the relevant skill, fetch and persist it into your vault, auto-select the right ones, and create a new skill when none exists** — across every domain.
 
 <details>
-<summary><b>📚 Explore all 48 offline skill packs &amp; 6 built-in GGUF models</b></summary>
+<summary><b>📚 Explore all 48 built-in skill packs &amp; 6 built-in GGUF models</b></summary>
 
 **Offline GGUF Model Catalog (`assets/ui/model-catalog.json`):**
 `Dorna 2 8B (Persian, 4.9 GB)` · `Qwen 3.5 4B (2.7 GB)` · `Aya Expanse 8B (5.1 GB)` · `Qwen 3.5 9B (5.7 GB)` · `Gemma 3 12B (7.3 GB)` · `Qwen 3 14B (9.0 GB)` — all `Q4_K_M` with resumable download &amp; SHA-256 verification.
@@ -234,9 +242,9 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 ## 🚀 Quick Start
 
-1. **Install** — Download [`Pol-Cloudflare-Bridge-1.0.4.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) (`versionCode 49`, same signing key — upgrades cleanly over `1.0.3` and earlier releases).
+1. **Install** — Download **Pol 1.0.5** (`versionCode 67`, same signing signature — installs over previous versions keeping your data) from [Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5): **`Pol_1.0.5_arm64-v8a.apk`** for 64-bit phones (recommended), **`Pol_1.0.5_armeabi-v7a.apk`** for weaker phones, or **`Pol_1.0.5_universal.apk`** for every phone. All three carry every capability.
 2. **Connect Your Worker *(optional)*** — Enter a Cloudflare API token to auto-create your private Worker in one click (or deploy [`worker/`](./worker/) manually and paste its URL + key).
-3. **Pick Any Path** — Open **Muse** or **Gemini**, jump into **Antigravity + Pol Studio**, or download one of the **6 GGUF models** to chat completely offline.
+3. **Pick Any Path** — Browse with the **full browser**, open **Muse** or **Gemini**, jump into **Antigravity** itself, or download one of the **6 GGUF models** to chat completely offline.
 
 <br/>
 
@@ -247,13 +255,12 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 | Release | Package | Size | Requirements | Link |
 | :---: | :---: | :---: | :--- | :---: |
 | **`1.0.5`** (`vc 67`) | `app.pol.bridge` | **arm64 / v7a / universal** | Android 8–15 · all capabilities, one signature | [**⬇️ Download APKs**](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
-| **`1.0.4`** (`vc 49`) | `app.pol.bridge` | **196.3 MB** (`205,816,615` B) | Android 8–15 (API 26–35) · ARM64 | [**⬇️ Download APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) |
+| `1.0.4` (`vc 49`, previous) | `app.pol.bridge` | **196.3 MB** (`205,816,615` B) | Android 8–15 (API 26–35) · ARM64 | [**⬇️ Download APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) |
 
 <details>
 <summary><b>🔒 Checksums, Security &amp; Source Transparency</b></summary>
 
-- **SHA-256:** `790636f392eb8e12b006bddef9a06877fd624b3308c62bd8bf0a3afe7732dae0`
-- **MD5:** `b52354c7b23d0dc7b794846d17673cf4`
+- **SHA-256 checksums for all three 1.0.5 builds:** [`SHA256SUMS`](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) in Release 1.0.5
 - **APK Signing Cert SHA-256 (v1 + v2 + v3):** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
 - **Security notice:** Pol is an independent project, not an official Meta, Google, or Cloudflare product. Treat any default bridge credential in the public APK as extractable; use your own Cloudflare Worker (auto-provisioned or from [`worker/`](./worker/)) for private traffic and avoid sending sensitive credentials over untrusted bridges.
 - **Source status:** Patched `1.0.4` protocol sources (`PolProtocol`, `ResponsesProtocol`, `AnthropicProtocol`, `PolStreamAdapter`) live in [`android/patches/v1.0.4/`](./android/patches/v1.0.4/), alongside `1.0.3` UI/bridge assets &amp; `skills-manifest.json` in [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) and [`worker/`](./worker/). A complete reproducible native APK build tree is not currently published.
@@ -264,7 +271,7 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 <div align="center">
 
-**Pol Cloudflare Bridge** · One app for Cloudflare, Muse, Gemini, Antigravity Studio &amp; Offline AI.
+**Pol Cloudflare Bridge** · One app for Cloudflare, a full browser, Muse, Gemini, Antigravity &amp; Offline AI.
 
 [Releases](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [Changelog](./CHANGELOG.md) &nbsp;·&nbsp; [Patches (`v1.0.4`)](./android/patches/v1.0.4/) &nbsp;·&nbsp; [Security](./SECURITY.md) &nbsp;·&nbsp; [فارسی](./README_FA.md)
 
