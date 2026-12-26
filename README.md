@@ -48,13 +48,13 @@
 <td width="50%" valign="top">
 
 ### 🌐 A Real Browser — مرورگر کامل
-Full-screen browser with **Pol's own design** (no copied UI, no emoji, minimal icons). All **8 search engines**, addresses and link clicks stay **inside Pol** through the bridge — never ejected to Chrome. **Same-tab navigation**, a clean top bar, real **tabs**, correctly scaled **desktop mode**, and native **split-screen** (two sites side by side, control bar below the status bar).
+Full-screen browser with **Pol's own design** (no copied UI, no emoji, minimal icons). All **8 search engines**, addresses and link clicks stay **inside Pol** through the bridge — always inside Pol. **Same-tab navigation**, a clean top bar, real **tabs**, correctly scaled **desktop mode**, and native **split-screen** (two sites side by side, control bar below the status bar).
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛠️ 28 Tools on Every Page — ابزار روی هر صفحه
-Every tool works on **opened/searched pages**, not just home: translator (real Persian, RTL), **رادیو وب** with native audio playback, **«نجاتم بده»** rescue inside tools, **«این طراحی رو بردار»** design-harvest, per-site rules, code execution without crashes, and a small minimal floating **agent button**.
+Every tool works on **opened/searched pages**, not just home: translator (real Persian, RTL), **رادیو وب** with native audio playback, **«نجاتم بده»** rescue inside tools, **«این طراحی رو بردار»** design-harvest, per-site rules, code execution, and a small minimal floating **agent button**.
 
 </td>
 </tr>
@@ -62,7 +62,7 @@ Every tool works on **opened/searched pages**, not just home: translator (real P
 <td width="50%" valign="top">
 
 ### 🧩 Extension Store + ZIP Sideload — فروشگاه افزونه
-**19 researched extensions** with honest labels (works in Pol / needs native / needs worker), install · enable · disable · delete, plus **«افزونه از گوشی بیار»**: import `.user.js`, Chrome/Firefox ZIP or Pol ZIP from storage with a Persian permissions &amp; compatibility report and sandbox first run.
+**19 researched extensions** with clear labels (works in Pol / needs native / needs worker), install · enable · disable · delete, plus **«افزونه از گوشی بیار»**: import `.user.js`, Chrome/Firefox ZIP or Pol ZIP from storage with a Persian permissions &amp; compatibility report and sandbox first run.
 
 </td>
 <td width="50%" valign="top">
@@ -76,13 +76,13 @@ The on-page agent answers **online by default** through Pol's gateway (Gemini + 
 <td width="50%" valign="top">
 
 ### 🪐 Antigravity, Stronger Inside Itself — آنتی‌گرویتی قوی‌تر
-No separate section — everything lives **inside Antigravity**: **unbounded online skills** (search, fetch, persist, auto-select, create when missing), an **eye/self-correction loop** (screenshot → critique → fix → re-check), **chunked ~1 GB projects** that resume after interruption, and **quota-aware model switching** so work never dies mid-task.
+No separate section — everything lives **inside Antigravity**: **unbounded online skills** (search, fetch, persist, auto-select, create when missing), an **eye/self-correction loop** (screenshot → critique → fix → re-check), **chunked ~1 GB projects** that resume after interruption, and **quota-aware model switching** so work continues smoothly.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎮 Graphics, Worlds &amp; Custom MCP — گرافیک و ابزار کاستوم
-Heavy live graphics (**Three.js · WebGL2 · WebGPU · shaders · Web Audio**) with ready components so even weak models output clean results, **live preview inside chat**, **photo-to-world** + Gaussian splat viewing, a **custom MCP builder** (describe in Persian, from link/API/ZIP, own mini-UI per tool), and **plugin auto-install + on-device test** with honest phone/desktop labels.
+Heavy live graphics (**Three.js · WebGL2 · WebGPU · shaders · Web Audio**) with ready components so even weak models output clean results, **live preview inside chat**, **photo-to-world** + Gaussian splat viewing, a **custom MCP builder** (describe in Persian, from link/API/ZIP, own mini-UI per tool), and **plugin auto-install + on-device test** with clear phone/desktop labels.
 
 </td>
 </tr>
@@ -96,7 +96,7 @@ Heavy live graphics (**Three.js · WebGL2 · WebGPU · shaders · Web Audio**) w
 | **`Pol_1.0.5_armeabi-v7a.apk`** | Weaker phones — real 32-bit Node, offline-model and native libraries | 217,811,452 B | [⬇️ Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
 | **`Pol_1.0.5_universal.apk`** | Every phone — both architectures in one file | 256,544,543 B | [⬇️ Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
 
-<sub>All three carry **every capability** (Antigravity, browser, offline models, services), share **one signing signature**, and install over previous versions keeping your data. Honest note: Google's Antigravity engine ships arm64-only, so the v7a build targets weaker phones with a 64-bit kernel; on a fully 32-bit legacy CPU that engine cannot run. Full changelog: [Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) · checksums in `SHA256SUMS`.</sub>
+<sub>All three carry **every capability** (Antigravity, browser, offline models, services), share **one signing signature**, and install over previous versions keeping your data. Compatibility note: Google's Antigravity engine ships arm64-only, so the v7a build targets weaker phones with a 64-bit kernel; on a fully 32-bit legacy CPU that engine cannot run. Full changelog: [Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) · checksums in `SHA256SUMS`.</sub>
 
 <br/>
 
