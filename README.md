@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-v1.0.4_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download Pol 1.0.4 APK" /></a>&nbsp;
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5"><img src="https://img.shields.io/badge/⬇_Download_APK-v1.0.5-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download Pol 1.0.5 APK" /></a>&nbsp;
 <a href="./README_FA.md"><img src="https://img.shields.io/badge/راهنمای_فارسی-Persian-06B6D4?style=for-the-badge" alt="Persian README" /></a>&nbsp;
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/★_Star-Support-F97316?style=for-the-badge" alt="Star Repository" /></a>
 <br/><br/>
@@ -22,17 +22,81 @@
 
 <br/><br/>
 
-<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.4 (vc 49)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
+<sub><code>Android 8–15</code> &nbsp;·&nbsp; <code>arm64-v8a · armeabi-v7a · universal</code> &nbsp;·&nbsp; <code>v1.0.5 (vc 67)</code> &nbsp;·&nbsp; <code>Auto-Worker</code> &nbsp;·&nbsp; <code>Muse &amp; Gemini</code> &nbsp;·&nbsp; <code>1,404 Skills</code> &nbsp;·&nbsp; <code>6 Offline GGUF Models</code></sub>
 
 <br/>
 
-[All Capabilities](#capabilities) &nbsp;·&nbsp; [Branching Architecture](#architecture) &nbsp;·&nbsp; [Scale &amp; Models](#vault) &nbsp;·&nbsp; [Quick Start](#start) &nbsp;·&nbsp; [Download](#download)
+[What's New in 1.0.5](#whats-new) &nbsp;·&nbsp; [All Capabilities](#capabilities) &nbsp;·&nbsp; [Branching Architecture](#architecture) &nbsp;·&nbsp; [Scale &amp; Models](#vault) &nbsp;·&nbsp; [Quick Start](#start) &nbsp;·&nbsp; [Download](#download)
 
 </div>
 
 <br/>
 
 <img src="./docs/assets/pol-bento.svg" width="100%" alt="Four Core Pillars of Pol 1.0.4: Bridge/Muse/Gemini, Antigravity & Studio, 1,404 Skills & Stage, Offline GGUF AI" />
+
+<br/>
+
+
+<a id="whats-new"></a>
+
+## 🆕 What's New in 1.0.5 — تازه‌های نسخه ۱.۰.۵
+
+<img src="./docs/assets/pol-v105.svg" width="100%" alt="Pol 1.0.5: full browser, stronger Antigravity, every phone" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 A Real Browser — مرورگر کامل
+Full-screen browser with **Pol's own design** (no copied UI, no emoji, minimal icons). All **8 search engines**, addresses and link clicks stay **inside Pol** through the bridge — never ejected to Chrome. **Same-tab navigation**, a clean top bar, real **tabs**, correctly scaled **desktop mode**, and native **split-screen** (two sites side by side, control bar below the status bar).
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ 28 Tools on Every Page — ابزار روی هر صفحه
+Every tool works on **opened/searched pages**, not just home: translator (real Persian, RTL), **رادیو وب** with native audio playback, **«نجاتم بده»** rescue inside tools, **«این طراحی رو بردار»** design-harvest, per-site rules, code execution without crashes, and a small minimal floating **agent button**.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 Extension Store + ZIP Sideload — فروشگاه افزونه
+**19 researched extensions** with honest labels (works in Pol / needs native / needs worker), install · enable · disable · delete, plus **«افزونه از گوشی بیار»**: import `.user.js`, Chrome/Firefox ZIP or Pol ZIP from storage with a Persian permissions &amp; compatibility report and sandbox first run.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Online Agent, Keys Server-Side — ایجنت آنلاین
+The on-page agent answers **online by default** through Pol's gateway (Gemini + NVIDIA), with Persian voice. Keys live **only on the Worker** — never inside the app — and **no Cloudflare Workers AI models** are used; your own key can override in settings.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪐 Antigravity, Stronger Inside Itself — آنتی‌گرویتی قوی‌تر
+No separate section — everything lives **inside Antigravity**: **unbounded online skills** (search, fetch, persist, auto-select, create when missing), an **eye/self-correction loop** (screenshot → critique → fix → re-check), **chunked ~1 GB projects** that resume after interruption, and **quota-aware model switching** so work never dies mid-task.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 Graphics, Worlds &amp; Custom MCP — گرافیک و ابزار کاستوم
+Heavy live graphics (**Three.js · WebGL2 · WebGPU · shaders · Web Audio**) with ready components so even weak models output clean results, **live preview inside chat**, **photo-to-world** + Gaussian splat viewing, a **custom MCP builder** (describe in Persian, from link/API/ZIP, own mini-UI per tool), and **plugin auto-install + on-device test** with honest phone/desktop labels.
+
+</td>
+</tr>
+</table>
+
+### 📱 Three Builds, All Capabilities — سه نسخه، همه قابلیت‌ها
+
+| Build | For | Size | Download |
+| :--- | :--- | :---: | :--- |
+| **`Pol_1.0.5_arm64-v8a.apk`** | 64-bit phones (recommended) | 223,168,984 B | [⬇️ Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
+| **`Pol_1.0.5_armeabi-v7a.apk`** | Weaker phones — real 32-bit Node, offline-model and native libraries | 217,811,452 B | [⬇️ Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
+| **`Pol_1.0.5_universal.apk`** | Every phone — both architectures in one file | 256,544,543 B | [⬇️ Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
+
+<sub>All three carry **every capability** (Antigravity, browser, offline models, services), share **one signing signature**, and install over previous versions keeping your data. Honest note: Google's Antigravity engine ships arm64-only, so the v7a build targets weaker phones with a 64-bit kernel; on a fully 32-bit legacy CPU that engine cannot run. Full changelog: [Release 1.0.5](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) · checksums in `SHA256SUMS`.</sub>
 
 <br/>
 
@@ -182,6 +246,7 @@ Full verified inventory: [`android/patches/v1.0.3/skills-manifest.json`](./andro
 
 | Release | Package | Size | Requirements | Link |
 | :---: | :---: | :---: | :--- | :---: |
+| **`1.0.5`** (`vc 67`) | `app.pol.bridge` | **arm64 / v7a / universal** | Android 8–15 · all capabilities, one signature | [**⬇️ Download APKs**](https://github.com/imgutss/pol-cloudflare-bridge/releases/tag/1.0.5) |
 | **`1.0.4`** (`vc 49`) | `app.pol.bridge` | **196.3 MB** (`205,816,615` B) | Android 8–15 (API 26–35) · ARM64 | [**⬇️ Download APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.4/Pol-Cloudflare-Bridge-1.0.4.apk) |
 
 <details>
