@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1033"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<rect width="1200" height="360" rx="28" fill="url(#g)"/>
+<text x="60" y="72" font-family="Segoe UI,Arial" font-size="40" font-weight="700" fill="#fff">Pol 1.0.5 — What's New</text>
+<text x="60" y="108" font-family="Segoe UI,Arial" font-size="20" fill="#cbd5e1">Full browser · Stronger Antigravity · Every phone</text>
+<g font-family="Segoe UI,Arial" font-size="19" fill="#e2e8f0">
+<rect x="60" y="140" width="330" height="150" rx="18" fill="#ffffff14" stroke="#f97316"/>
+<text x="88" y="185" font-weight="700" fill="#fdba74">Browser</text>
+<text x="88" y="220">8 engines · 28 tools</text><text x="88" y="250">Split · Desktop · Radio</text>
+<rect x="435" y="140" width="330" height="150" rx="18" fill="#ffffff14" stroke="#8b5cf6"/>
+<text x="463" y="185" font-weight="700" fill="#c4b5fd">Antigravity</text>
+<text x="463" y="220">Unbounded skills · Eye loop</text><text x="463" y="250">Graphics · Custom MCP</text>
+<rect x="810" y="140" width="330" height="150" rx="18" fill="#ffffff14" stroke="#06b6d4"/>
+<text x="838" y="185" font-weight="700" fill="#67e8f9">Every Phone</text>
+<text x="838" y="220">arm64 · v7a · universal</text><text x="838" y="250">All capabilities · One signature</text></g>
+<rect x="60" y="318" width="1080" height="6" rx="3" fill="url(#o)"/></svg>
